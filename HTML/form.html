@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form action="#">
+        <!-- <label for="name">Name:</label> -->
+        <fieldset>
+            <legend>User ENtered Input Elements</legend>
+            <input type="hidden" placeholder="Enter Your Name" name="User_Name" minlength="3" maxlength="15" autofocus
+            autocomplete="off" value="Raghava" readonly disabled><br><br>
+        <input type="password" placeholder="Password" name="password"><br><br>
+        <input type="email" placeholder="Email" name="Email" autocomplete="off">
+        <input type="tel" placeholder="Phone Number" name="Mobile" pattern="[0-9]{10}">
+        <input type="url" placeholder="URL" name="url">
+        <input type="number" step="2" min="18" max="100">
+        <input type="search">
+        </fieldset>
+        <fieldset>
+            <legend>Selected Input ELements</legend>
+            <input type="date" min="2025-03-01" max="2027-01-01">
+        <input type="time">
+        <input type="datetime-local">
+        <input type="month">
+        <input type="week">
+
+        <label for="">Gender:</label>
+        <input type="radio" name="gender" value="male" id="male">
+        <label for="male">Male</label>
+        <input type="radio" name="gender" value="female">
+        <label for="">Female</label>
+
+        <input type="radio" checked name="gender">
+        <label for="">Others</label>
+
+        <label for="">Skills:</label>
+        <input type="checkbox" name="skills" value="html">
+        <label for="">HTML</label>
+        <input type="checkbox" name="skills" value="css">
+        <label for="">CSS</label>
+        <input type="checkbox" name="skills" value="js">
+        <label for="">JS</label>
+
+
+        <select name="Course" id="" multiple title="Select any COurse">
+            <option value="">---Select---</option>
+            <option value="jfs">JFS</option>
+            <option value="pfs">PFS</option>
+
+        </select>
+        </fieldset>
+
+        <input type="file" name="resume" accept=".pdf" multiple>
+        <input type="color" value="#fff09">
+        <input type="range">
+        <textarea name="" id="" rows="5" cols="50"></textarea>
+
+        <!-- <button>submit</button> -->
+        <input type="button" value="submit">
+        <input type="submit">
+        <input type="reset">
+
+
+    </form>
+
+
+      
+        <form action="" style="background-color: aquamarine; width: 30%; text-align: center; border: 2px solid red; border-radius: 20px;">
+              <h1 style="color: blue;">Login form</h1>
+            <input type="text" style="padding: 10px;"><br><br>
+            <input type="password"><br><br>
+            <button style="background-color: red; color: white; padding: 10px 30px; border: none; border-radius: 20px;" >Login</button><br><br>
+        </form>
+    
+
+<div>
+    <h1>Login form</h1>
+    <form action="https://script.google.com/macros/s/AKfycbx__YdW3PnmcYRxbX06XmDUkbFzHS0JQIwtkCCb9SALSIOgJCI7i15j-iqoflX-HMWZ/exec" method="post" style="display: grid; grid-template-columns: 100px 50px 300px;" >
+        <label for="">First Name</label>
+        <span>:</span>
+        <input type="text" name="firstName1" placeholder="Enter First Name">
+        
+        <label for="">Last Name</label>
+        <span>:</span>
+        <input type="text" name="lastName" placeholder="Enter Last Name">
+      
+        <label for="">Age</label>
+        <span>:</span>
+        <input type="number" name="age" placeholder="Enter Age">
+
+        
+        <label for="">Email</label>
+        <span>:</span>
+        <input type="email" name="email" placeholder="Enter Email">
+
+        <label>Gender</label>
+        <span>:</span>
+        
+        <div>
+            <input type="radio" name="gender" value="male">Male
+            <input type="radio" name="gender" value="female">Female
+        </div>
+
+        <button>Register</button>
+
+
+
+
+
+    </form>
+</div>
+
+
+
+<p style="color:red">Heading paragraph element</p>
+<p>Heading <span style="color:red;text-decoration:line-through"> paragraph</span> element</p>
+</body>
+
+</html>
