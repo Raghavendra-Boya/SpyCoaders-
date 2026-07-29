@@ -1,0 +1,125 @@
+/* what is Seloector: 
+
+selectors are used to target/select HTML elements we can apply the styles to them
+
+without selectors:
+1. css cannpt identify elements
+2. styling will be difficult
+3. reusability is impossible
+4. large projects become unmanageable
+
+with selectoes: 
+
+
+imagine acollege: 
+students = HTML Elemts
+ROll Number = selector
+Dress code = css styles
+
+all students = rtag selector
+only CSE student = class selector
+style one topper =  ID selector
+
+types of selectors: 
+1. universal selector(*)
+    targets all elements in webpage
+    *{
+        property: value;
+    }
+2. tag selector(tag name):
+targets the element by HTML tag name 
+
+3. class selector(.)
+    targets multople elements using class name
+        class="calssname"
+
+4. ID selector(#)
+    targets Unique elemts
+
+
+    Class                               ID
+    1. duplicated                       unique
+    2. .                                #
+    3. multiple elements                   single element
+    
+5. group selector(,): 
+
+6. psedudo class selector(:)
+psedu class selector are used ti style an element based on the: 
+-user action
+-position
+-state
+
+example: 
+-hovering mouse
+-click button
+-focusing input
+
+sellector:pseudo-class{
+}
+
+1. hover
+2. :active---applies styles when element is clicked
+3. :focus---applies styles when innput gets focused
+4. visted---styles visited links
+5. link---styles unvisited links
+6. :first-child
+*/
+*{
+    margin: 0px;
+    padding: 0px;
+}
+/* p{
+    color:red;
+} */
+
+.paragraph{
+    color:red;
+
+}
+#unique{
+    font-size: 40px;
+    color:blue;
+
+}
+
+span,.paragraph,#unique{
+    background-color: yellow;
+}
+.card{
+    width: 300px;
+     background-color: rgb(71, 71, 71); 
+     color: white;padding: 20px; 
+     border-radius:20px ;"
+}
+
+.card:hover{
+    background-color: blue;
+    color: white;
+    width:320px;
+}
+.card:active{
+    background-color: red;
+}
+
+.input{
+    outline: none;
+}
+.input:focus{
+    border: 2px solid blue;
+}
+a:visited{
+    color:red;
+}
+a:link{
+    color:green;
+}
+
+
+li:nth-child(2n+1){
+    color:red;
+}
+input:checked{
+    width: 100px;
+}
+
