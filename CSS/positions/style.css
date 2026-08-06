@@ -1,0 +1,84 @@
+/*
+Positions:
+
+positions are used to controll the elements where an element should appear on the web page
+
+but by defaultyly HTML elements appear one after another
+
+1. static
+2. relative
+3. abssolute
+4. fixed
+5. sticky
+
+
+
+1.static:
+default position of every element in HTML file
+
+static elements we cant able to move form one posotion to another postion beacause its not support for top,left,right,bottom
+
+
+2. relative:
+moves elemnst relative to its original position
+
+
+---original position will be reserved, it not allow any other elemnts into the original position
+
+
+3. absolute:
+
+moves relative to nearest parent
+
+-removes from normal document flow, it not going to accupie the space, it allows next elements into its position
+
+
+4. fixed:
+fixed means element stays fixed on screen
+
+even if you scoroll thepage element position is fixed
+*/
+
+.box{
+    width:200px;
+    height:200px;
+}
+
+.static{
+    background-color:red;
+    position:static;
+    top:300px;
+  
+}
+
+
+.relative{
+    background-color:yellow;
+    position:relative;
+    left:300px;
+  
+}
+
+
+.absolute{
+    background-color:aqua;
+    position:absolute;
+    top:0px;
+    right:0px;
+}
+.parent{
+    background-color:gray;
+    width:60%;
+    height:400px;
+    position:relative;
+    top:100px;
+    z-index:2000;
+}
+
+.fixed{
+    background-color:green;
+    position:sticky;
+    top: 200px;
+    z-index:4000;
+
+}

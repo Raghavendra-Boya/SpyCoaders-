@@ -1,0 +1,70 @@
+/*
+layout:
+layout is a way we arrange the elemnts on webpage
+
+before CSS layouts, developers used tables,float, positions to arrange the content, which mde websites difficulty to maintain and ompossible to create responsive application
+
+CSS introduced two powerful layout cvoncepts:
+
+1. flexbox
+2. grid 
+
+
+
+1. flex box layout:
+flexbox is a one-dimensional layout system,
+
+it can arrange elements on eother row or column direction
+
+disply:flex;
+
+
+2 parts:
+
+1. flex-container
+    disply: flex;----convers all block level childs into inline childs
+2. flex-items
+
+*/
+
+
+.box{
+    width:350px;
+    height:100px;
+    background-color:aqua;
+    border-radius:30px;
+    /* flex-grow:1; */
+}
+.container{
+    background-color:gray;
+    height:300px;
+
+    display:flex;
+    flex-direction:row;
+    /* justify-content:center; */
+    /* align-items:center; */
+    /* flex-wrap:wrap; */
+    gap:20px;
+}
+.box1{
+    /* flex-grow:1; */
+    background-color:red;
+    /* flex-basis:500px; */
+    /* flex-shrink:2; */
+    flex: 1 2 350px;
+    order:2;
+
+}
+.box2{
+    /* flex-grow:1; */
+    /* flex-shrink:4; */
+    flex: 2 4 350px;
+    order:3;
+
+}
+.box3{
+    /* flex-grow:3; */
+    /* flex-shrink:6; */
+    flex: 3 6 350px;
+    order:1;
+}
