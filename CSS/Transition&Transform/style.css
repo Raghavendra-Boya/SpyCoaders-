@@ -1,0 +1,42 @@
+/*
+
+Transofrm:
+
+transform is used to change the shape,position,size,angle of an ement without effecting the normal document flow
+
+without transform:c
+- website looks static
+- UI fels boaring
+
+with:
+-attractive UI
+
+transform:values:
+
+values:
+-translate(x,y)-----move elemnts from original position to any other position
+-scale(1.5)----change the size element
+-rotate(45deg)----change the angle of element
+*/
+
+
+.box{
+    width:250px;
+    height:100px;
+    background-color:aqua;
+    border-radius:30px;
+    transition-duration: 2s;
+    transition-property: all;
+    /* transition-delay:3s; */
+    transition-timing-function: ease-in-out;
+   transition: 2s ease-in-out 0s all; 
+}
+.box:hover{
+    transform:translateY(-5px);
+    /* transition:all 1s; */
+    transform:scaleY(0.5);
+    transform:rotateY(180deg);
+    background-color: red;
+    border:3px solid rgb(6, 6, 6);
+    transform: translateY(-5px) scaleY(0.5) rotateY(180deg);
+}
