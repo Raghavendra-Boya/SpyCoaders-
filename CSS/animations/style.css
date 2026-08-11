@@ -1,0 +1,129 @@
+/*
+what is animation:
+animation is allows you to mo=ve elements automatically without any hover(human interaction)
+
+-carousels
+-loading effect
+-notifications
+-typing effect
+
+@keyframes animationName{
+
+from{
+    property:value;
+}
+to{
+    property:value;
+}
+}
+
+@keyframes animationName{
+0%{
+    property:value;
+}
+50%{
+    property:value;
+}
+    100%{
+    property:value;
+}
+*/
+
+
+
+
+.box{
+    width:150px;
+    height:150px;
+    background-color:aqua;
+    border-radius:30px;
+    
+}
+.box-1{
+    animation-name:move;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate-reverse;
+    animation-fill-mode: forwards;
+    animation-delay:2s;
+    animation:animationName duration timing-function delay iteration-count direction fill-mode play-state;
+  
+}
+
+.box:hover{
+  animation-play-state: paused;
+}
+
+
+@keyframes move{
+    /* from{
+        transform:translate(0px)
+    }
+    to{
+        transform:translate(300px)
+    } */
+     0%{
+        transform:translate(0px);
+        opacity:1;
+     }
+     25%{
+        transform:translate(300px,0px);
+        opacity:0.5;
+     }
+        50%{
+            transform:translate(300px,300px);
+        opacity:0.2;
+        }
+        75%{
+            transform:translate(200px,300px);
+        opacity:0.5;
+        }
+        100%{
+            transform:translate(0px,0px);
+        opacity:1;
+        }
+}
+
+.spinner{
+    width:150px;
+    height:150px;
+    border:5px solid aqua;
+    border-radius: 50%;
+    border-top:5px solid white;
+    animation: spin 2s ease-in-out infinite;
+}
+
+@keyframes spin{
+    0%{
+        transform:rotate(0deg);
+    }
+    100%{
+        transform:rotate(360deg);
+    }
+}
+
+h1{
+    background-color:red;
+    color:rgb(6, 6, 6);
+    width:0%;
+    overflow:hidden;
+    animation: typing 5s steps(30) forwards, blink 0.5s infinite ;
+    white-space:nowrap;
+    border-right:2px solid black;
+}
+
+
+@keyframes typing{
+    0%{
+        width:0%;
+    }
+    100%{
+        width:50%;
+    }
+}
+
+@keyframes blink{
+    50%{
+        border-color:transparent;
+    }
+}
