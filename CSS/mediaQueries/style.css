@@ -1,0 +1,107 @@
+/*
+WHat is Media Query:
+media query is allows us to applly different styles based on the screen size
+
+syntax:
+@media condition{
+    selector{
+    property:vlaue;
+}
+}
+
+
+brak points:
+
+desktop--->1440px
+laptop----> max-width:1439px and min-width: 1024px
+tablet---->max-width:1023px and min-width:768px
+mobile---->max-width:767px and min-width:425px
+
+why:
+1. responsive design
+2. better user experience
+3. supports for different devoices
+
+problems:
+1. poor user experience
+2. images overflow
+3. text too small in mobile devices
+
+*/
+
+/* .box{
+height:200px;
+background-color: red;
+}
+
+@media (max-width:1023px) and (min-width:768px){
+    .box{
+        background-color: green;
+    }
+}
+@media (max-width:767px) and (min-width:425px){
+    .box{
+        background-color: orangered;
+    }
+} */
+
+header{
+    background-color: rgb(40, 39, 39);
+    color:white;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+.logo{
+    font-size: 30px;
+    font-weight: bold;
+}
+.nav-links{
+    display: flex;
+    gap:30px;
+    list-style-type: none;
+}
+.nav-links a{
+    color:rgb(194, 11, 11);
+    text-decoration: none;
+}
+.menu-btn,#menu{
+    display: none;
+
+}
+
+
+@media (max-width:1023px){
+    .navbar{
+        flex-direction: column;
+    }
+    .nav-links{
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width:767px){
+    .navbar{
+        flex-direction: row;
+    }
+    .menu-btn{
+        display: block;
+    }
+    .nav-links{
+        position: absolute;
+        background-color: #333;
+        top:20px;
+        width: 100%;
+        overflow: hidden;
+        height:0%;
+        transition: height 0.5s linear;
+    }
+
+    #menu:checked ~ .nav-links{
+        height:300px;
+    }
+}
